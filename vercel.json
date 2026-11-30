@@ -17,6 +17,9 @@
     { "source": "/services/:path*", "destination": "/", "permanent": true },
     { "source": "/contact/:path*", "destination": "/", "permanent": true },
     { "source": "/reviews/:path*", "destination": "/", "permanent": true },
-    { "source": "/gallery/:path*", "destination": "/", "permanent": true }
+    { "source": "/gallery/:path*", "destination": "/", "permanent": true },
+    { "source": "/sod-irrigation.html", "destination": "/", "permanent": true },
+    { "source": "/decks-pergolas-fences.html", "destination": "/", "permanent": true },
+    { "source": "/full-yard-remodels.html", "destination": "/", "permanent": true }
   ]
 }
