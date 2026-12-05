@@ -1,0 +1,5 @@
+# Netlify _redirects (place at site root). Only if the site is hosted on Netlify.
+# Confirm the host first; these rules are not valid on other hosts.
+/sod-irrigation.html         /                301
+/decks-pergolas-fences.html  /                301
+/full-yard-remodels.html     /                301
