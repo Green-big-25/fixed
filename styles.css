@@ -191,3 +191,16 @@
 
 /* long menu: let it scroll on short screens */
 .menu-panel{max-height:calc(100vh - 86px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+
+/* phone fixes: review cards fit the narrowest screens, and the menu button is a full-size tap target */
+.rev-grid{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.menu-btn{min-height:44px;padding:6px 4px}
+
+/* burger menu: cities grouped under a collapsible "Service Areas" row, same look as Services */
+.menu-areas{border-bottom:1px solid #eef1f4}
+.menu-areas summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;padding:12px 4px;font-size:1.05rem;font-weight:500;color:var(--ink);cursor:pointer;list-style:none}
+.menu-areas summary::-webkit-details-marker{display:none}
+.menu-areas summary::after{content:'+';font-size:1.5rem;font-weight:400;color:var(--green-dark);line-height:1}
+.menu-areas[open] summary::after{content:'\2013'}
+.menu-areas summary:hover{color:var(--green-dark)}
+.menu-areas .menu-sub{display:block}

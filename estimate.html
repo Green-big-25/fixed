@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Estimate | Green Landscaping | Call (916) 849-4844</title>
+<meta name="description" content="Artificial turf, concrete, pavers and retaining walls in Sacramento, Elk Grove and Rancho Cordova. Call or text (916) 849-4844 for a free estimate. CSLB C-27 #1059991.">
+<!-- Ad landing page: reachable by direct link only. Not in the menu, not in the sitemap, hidden from search. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* ---- Holiday look for this page only. To go back to the everyday look after the season,
+          change the three colors below to: --lp-deep:#0b2b4c; --lp-accent:#1fd05f; --lp-cream:#effcf3;
+          and delete the .lp-lights block in the page. ---- */
+  :root{--lp-deep:#7A1220;--lp-deeper:#5a0c17;--lp-accent:#E8C46A;--lp-cream:#FBF6EC;--lp-pine:#12482f}
+  body{padding-bottom:0}
+  section{padding:64px 0}
+
+  .lp-lights{height:22px;background:var(--lp-deeper);position:relative;overflow:hidden}
+  .lp-lights::before{content:"";position:absolute;left:0;right:0;top:3px;height:2px;background:rgba(255,255,255,.25)}
+  .lp-lights::after{content:"";position:absolute;left:0;right:0;top:5px;height:12px;
+    background:
+      radial-gradient(circle at 12px 6px,#E8C46A 0 5px,transparent 6px) 0 0/96px 12px repeat-x,
+      radial-gradient(circle at 12px 6px,#ffffff 0 5px,transparent 6px) 32px 0/96px 12px repeat-x,
+      radial-gradient(circle at 12px 6px,#3fbf73 0 5px,transparent 6px) 64px 0/96px 12px repeat-x;
+    filter:drop-shadow(0 0 5px rgba(255,235,170,.8))}
+
+  .lp-hero{position:relative;color:#fff;text-align:center;padding:72px 24px 78px;
+    background:linear-gradient(rgba(90,12,23,.86),rgba(122,18,32,.9)),url('images/paver-front-yard-mulch-lights.jpg') center/cover no-repeat}
+  .lp-eyebrow{display:inline-block;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:var(--lp-accent);
+    border:1px solid rgba(232,196,106,.55);border-radius:999px;padding:7px 18px;margin-bottom:22px}
+  .lp-hero h1{color:#fff;font-size:clamp(2.3rem,6.4vw,4.2rem);max-width:860px;margin:0 auto 16px;text-wrap:balance}
+  .lp-hero h1 em{font-style:normal;color:var(--lp-accent)}
+  .lp-hero p.lead{max-width:640px;margin:0 auto 30px;font-size:1.12rem;color:#fbeff0}
+  .lp-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .lp-call{background:var(--lp-accent);color:#3a0a12;font-weight:700;font-size:1.22rem;padding:18px 34px;border-radius:14px;text-decoration:none;
+    display:inline-flex;align-items:center;gap:12px;box-shadow:0 8px 26px rgba(0,0,0,.35);transition:transform .15s}
+  .lp-call:hover{transform:translateY(-2px)}
+  .lp-text{background:transparent;color:#fff;font-weight:600;font-size:1.12rem;padding:18px 30px;border-radius:14px;text-decoration:none;
+    border:2px solid rgba(255,255,255,.8);display:inline-flex;align-items:center;gap:10px}
+  .lp-text:hover{background:rgba(255,255,255,.12)}
+  .lp-trust{margin-top:26px;font-size:.95rem;color:#f6dfe2;display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
+  .lp-trust span::before{content:"✓ ";color:var(--lp-accent);font-weight:700}
+
+  .lp-steps{background:var(--lp-cream)}
+  .lp-steps h2{margin-bottom:34px}
+  .lp-step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;max-width:980px;margin:0 auto}
+  .lp-step{background:#fff;border-radius:16px;padding:26px 24px;box-shadow:var(--shadow);border-top:4px solid var(--lp-deep)}
+  .lp-step .n{font-family:var(--serif);font-size:2rem;color:var(--lp-deep);line-height:1}
+  .lp-step h3{color:var(--navy);margin:10px 0 6px;font-size:1.12rem}
+  .lp-step p{color:#41536b;font-size:.97rem}
+
+  .lp-work h2{margin-bottom:10px}
+  .lp-work .sub-center{text-align:center;color:#33455e;margin-bottom:30px}
+  .lp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:16px}
+  .lp-card{position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:block;text-decoration:none}
+  .lp-card img{width:100%;height:250px;object-fit:cover}
+  .lp-card span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;color:#fff;font-weight:600;
+    background:linear-gradient(transparent,rgba(20,10,12,.85))}
+
+  .lp-reviews{background:var(--lp-pine)}
+  .lp-reviews h2{color:#fff;margin-bottom:30px}
+
+  .lp-form{background:var(--lp-cream)}
+  .lp-form h2{margin-bottom:8px}
+  .lp-form .sub-center{text-align:center;color:#33455e}
+  .lp-form .btn{background:var(--lp-deep);box-shadow:0 4px 16px rgba(122,18,32,.35)}
+  .lp-form .btn:hover{background:var(--lp-deeper)}
+
+  .lp-foot{background:var(--lp-deeper);color:#f3dfe1;text-align:center;padding:30px 24px 110px;font-size:.93rem}
+  .lp-foot a{color:#fff}
+
+  .lp-bar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(40,6,12,.96);box-shadow:0 -6px 20px rgba(0,0,0,.3)}
+  .lp-bar a{flex:1;text-align:center;font-weight:700;text-decoration:none;padding:14px 10px;border-radius:12px;font-size:1.05rem}
+  .lp-bar .c{background:var(--lp-accent);color:#3a0a12}
+  .lp-bar .t{background:#fff;color:var(--lp-deep)}
+  @media(min-width:900px){.lp-bar{left:auto;right:22px;bottom:22px;width:360px;border-radius:16px;padding:10px}.lp-foot{padding-bottom:40px}}
+  @media(prefers-reduced-motion:reduce){.lp-call{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/"><img src="images/logo.png" alt="Green Landscaping logo" width="188" height="199"><span>Green Landscaping</span></a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu-panel"><span class="bars"><span></span><span></span><span></span></span>Menu</button>
+  </div>
+  <nav class="menu-panel" id="menu-panel">
+    <div class="wrap">
+      <a href="/">Home</a>
+      <button class="menu-sub-btn" id="svc-toggle" aria-expanded="false">Services <span id="svc-plus">+</span></button>
+      <div class="menu-sub" id="svc-sub">
+        <a href="artificial-turf.html">Artificial Turf</a>
+        <a href="concrete-patios.html">Concrete &amp; Patios</a>
+        <a href="pavers-hardscape.html">Pavers &amp; Hardscape</a>
+        <a href="retaining-walls.html">Retaining Walls</a>
+      </div>
+      <details class="menu-areas">
+        <summary>Service Areas</summary>
+        <div class="menu-sub">
+<a href="elk-grove.html">Elk Grove</a>
+<a href="rancho-cordova.html">Rancho Cordova</a>
+<a href="sacramento.html">Sacramento</a>
+<a href="folsom.html">Folsom</a>
+<a href="roseville.html">Roseville</a>
+<a href="rancho-murieta.html">Rancho Murieta</a>
+<a href="vineyard.html">Vineyard</a>
+        </div>
+      </details>
+      <a href="/#work">Our Best Work</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/#about">About Us</a>
+      <a href="#contact">Free Estimate</a>
+      <a href="tel:+19168494844">Call (916) 849-4844</a>
+    </div>
+  </nav>
+</header>
+
+<div class="lp-lights" aria-hidden="true"></div>
+
+<section class="lp-hero">
+  <div class="lp-eyebrow">January start dates are open</div>
+  <h1>A yard worth <em>coming home to.</em></h1>
+  <p class="lead">Artificial turf, concrete patios, pavers and retaining walls, built by Jose and his crew. Call or text now and get your free estimate before the new year.</p>
+  <div class="lp-cta">
+    <a class="lp-call" href="tel:+19168494844">📞 Call (916) 849-4844</a>
+    <a class="lp-text" href="sms:+19168494844?&body=Hi%2C%20I%27d%20like%20a%20free%20estimate%20for%20my%20yard.">💬 Text us a photo</a>
+  </div>
+  <div class="lp-trust">
+    <span>Free estimates</span>
+    <span>CSLB C-27 Lic. #1059991</span>
+    <span>Sacramento, Elk Grove &amp; Rancho Cordova</span>
+  </div>
+</section>
+
+<section class="lp-steps">
+  <div class="wrap">
+    <h2>Three steps. No pressure.</h2>
+    <div class="lp-step-grid">
+      <div class="lp-step"><div class="n">1</div><h3>Call or text a photo</h3><p>Send a picture of your yard to (916) 849-4844 and tell us what you want done.</p></div>
+      <div class="lp-step"><div class="n">2</div><h3>We come measure</h3><p>We measure the yard and check how it drains, so the job is built right the first time.</p></div>
+      <div class="lp-step"><div class="n">3</div><h3>You get one number</h3><p>One clear number for the whole job. You decide from there.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="lp-work">
+  <div class="wrap">
+    <h2>What we build</h2>
+    <p class="sub-center">Real jobs from our crew. Tap one to see more.</p>
+    <div class="lp-grid">
+      <a class="lp-card" href="artificial-turf.html"><img src="images/turf-backyard-river-rock.jpg" alt="Backyard with artificial turf and a river rock border" width="1200" height="900"><span>Artificial Turf</span></a>
+      <a class="lp-card" href="concrete-patios.html"><img src="images/concrete-patio-diamond.jpg" alt="Concrete patio with a diamond score pattern" loading="lazy"><span>Concrete &amp; Patios</span></a>
+      <a class="lp-card" href="pavers-hardscape.html"><img src="images/paver-walkway-patio-finished.jpg" alt="Finished paver patio and stepped walkway" loading="lazy" width="1200" height="900"><span>Pavers &amp; Hardscape</span></a>
+      <a class="lp-card" href="retaining-walls.html"><img src="images/retaining-wall-curved.jpg" alt="Curved block retaining wall with tiered lawn" loading="lazy" width="912" height="1136"><span>Retaining Walls</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="lp-reviews">
+  <div class="wrap">
+    <h2>What neighbors say</h2>
+    <div class="rev-grid">
+      <div class="rev"><span class="s">★★★★★</span><p>"Awesome company. They did my backyard (concrete, artificial turf, rock, and a drip system). Very happy with the result."</p><div class="who">Eduardo Jose · Google Review</div></div>
+      <div class="rev"><span class="s">★★★★★</span><p>"I'm obsessed with my front yard right now. Jose and team executed our hardscaping to perfection! They were very quick."</p><div class="who">Samantha Raymundo · Google Review</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="lp-form">
+  <div class="wrap">
+    <h2>Rather have us call you?</h2>
+    <p class="sub-center">Fill this out and hit send. It opens your Messages app with your request already typed.</p>
+    <div class="form-wrap">
+      <form id="quote-form">
+        <label for="f-name">Your Name *</label>
+        <input id="f-name" name="name" required placeholder="First and last name">
+        <label for="f-phone">Phone *</label>
+        <input id="f-phone" name="phone" type="tel" required placeholder="(916) 555-1234">
+        <label for="f-city">City / Neighborhood</label>
+        <input id="f-city" name="city" placeholder="e.g. Elk Grove, Rancho Cordova">
+        <label for="f-service">What do you need?</label>
+        <select id="f-service" name="service">
+          <option>Artificial Turf</option>
+          <option>Concrete / Patio</option>
+          <option>Turf + Concrete Package</option>
+          <option>Pavers / Walkway</option>
+          <option>Retaining Wall</option>
+          <option>Something Else</option>
+        </select>
+        <button class="btn btn-green" type="submit" style="margin-top:24px;width:100%">📲 Text Us My Request</button>
+        <div id="form-status"></div>
+        <p class="form-note">We typically respond the same day. No spam, no pressure.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="lp-foot">
+  <p><strong>Green Landscaping</strong> · <a href="tel:+19168494844">(916) 849-4844</a> · Sacramento, California</p>
+  <p>CSLB Lic. #1059991 (C-27) · <a href="/">Visit our website</a></p>
+</div>
+
+<div class="lp-bar">
+  <a class="c" href="tel:+19168494844">📞 Call Now</a>
+  <a class="t" href="sms:+19168494844?&body=Hi%2C%20I%27d%20like%20a%20free%20estimate%20for%20my%20yard.">💬 Text Us</a>
+</div>
+
+<script>
+  var mb = document.getElementById('menu-btn'), mp = document.getElementById('menu-panel');
+  mb.addEventListener('click', function(){
+    var open = mp.classList.toggle('open');
+    mb.setAttribute('aria-expanded', open);
+  });
+  mp.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mp.classList.remove('open'); }); });
+  var st = document.getElementById('svc-toggle'), ss = document.getElementById('svc-sub'), sp = document.getElementById('svc-plus');
+  st.addEventListener('click', function(){
+    var open = ss.classList.toggle('open');
+    st.setAttribute('aria-expanded', open);
+    sp.textContent = open ? '–' : '+';
+  });
+  document.getElementById('quote-form').addEventListener('submit', function(e){
+    e.preventDefault();
+    var form = e.target, status = document.getElementById('form-status');
+    var data = {
+      name: form.name.value, phone: form.phone.value, city: form.city.value,
+      service: form.service.value, details: 'From the ad landing page',
+      _subject: 'NEW LEAD from ad page: ' + form.service.value + ' — ' + form.name.value,
+      _cc: '9168494844@tmomail.net',
+      _template: 'table'
+    };
+    try {
+      fetch('https://formsubmit.co/ajax/greenlandscaping1209@gmail.com', {
+        method: 'POST', headers: {'Content-Type':'application/json','Accept':'application/json'},
+        body: JSON.stringify(data)
+      }).catch(function(){});
+    } catch(err) {}
+    var smsBody = encodeURIComponent('New quote request — ' + data.name + ' | ' + data.phone + (data.city ? ' | ' + data.city : '') + ' | ' + data.service);
+    status.style.display='block'; status.style.color='#12aa47';
+    status.innerHTML = 'Opening your Messages app — just hit send! If nothing opens, text us at <a href="sms:+19168494844">(916) 849-4844</a>.';
+    window.location.href = 'sms:+19168494844?&body=' + smsBody;
+  });
+</script>
+</body>
+</html>
