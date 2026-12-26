@@ -13,37 +13,29 @@
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  /* ---- Holiday look for this page only. To go back to the everyday look after the season,
-          change the three colors below to: --lp-deep:#0b2b4c; --lp-accent:#1fd05f; --lp-cream:#effcf3;
-          and delete the .lp-lights block in the page. ---- */
-  :root{--lp-deep:#7A1220;--lp-deeper:#5a0c17;--lp-accent:#E8C46A;--lp-cream:#FBF6EC;--lp-pine:#12482f}
+  /* ---- New Year look for this page only (navy and gold). To go back to the everyday look later,
+          change --lp-accent to #1fd05f and --lp-cream to #effcf3. ---- */
+  :root{--lp-deep:#0b2b4c;--lp-deeper:#071d35;--lp-accent:#E8C46A;--lp-cream:#F4F7FB;--lp-pine:#12482f}
   body{padding-bottom:0}
   section{padding:64px 0}
 
-  .lp-lights{height:22px;background:var(--lp-deeper);position:relative;overflow:hidden}
-  .lp-lights::before{content:"";position:absolute;left:0;right:0;top:3px;height:2px;background:rgba(255,255,255,.25)}
-  .lp-lights::after{content:"";position:absolute;left:0;right:0;top:5px;height:12px;
-    background:
-      radial-gradient(circle at 12px 6px,#E8C46A 0 5px,transparent 6px) 0 0/96px 12px repeat-x,
-      radial-gradient(circle at 12px 6px,#ffffff 0 5px,transparent 6px) 32px 0/96px 12px repeat-x,
-      radial-gradient(circle at 12px 6px,#3fbf73 0 5px,transparent 6px) 64px 0/96px 12px repeat-x;
-    filter:drop-shadow(0 0 5px rgba(255,235,170,.8))}
+  .lp-gold{height:5px;background:linear-gradient(90deg,#E8C46A,#FFF1BF 50%,#E8C46A)}
 
   .lp-hero{position:relative;color:#fff;text-align:center;padding:72px 24px 78px;
-    background:linear-gradient(rgba(90,12,23,.86),rgba(122,18,32,.9)),url('images/paver-front-yard-mulch-lights.jpg') center/cover no-repeat}
+    background:linear-gradient(rgba(7,29,53,.84),rgba(11,43,76,.9)),url('images/paver-front-yard-mulch-lights.jpg') center/cover no-repeat}
   .lp-eyebrow{display:inline-block;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:var(--lp-accent);
     border:1px solid rgba(232,196,106,.55);border-radius:999px;padding:7px 18px;margin-bottom:22px}
   .lp-hero h1{color:#fff;font-size:clamp(2.3rem,6.4vw,4.2rem);max-width:860px;margin:0 auto 16px;text-wrap:balance}
   .lp-hero h1 em{font-style:normal;color:var(--lp-accent)}
-  .lp-hero p.lead{max-width:640px;margin:0 auto 30px;font-size:1.12rem;color:#fbeff0}
+  .lp-hero p.lead{max-width:640px;margin:0 auto 30px;font-size:1.12rem;color:#eef4fb}
   .lp-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .lp-call{background:var(--lp-accent);color:#3a0a12;font-weight:700;font-size:1.22rem;padding:18px 34px;border-radius:14px;text-decoration:none;
+  .lp-call{background:var(--lp-accent);color:#0b2b4c;font-weight:700;font-size:1.22rem;padding:18px 34px;border-radius:14px;text-decoration:none;
     display:inline-flex;align-items:center;gap:12px;box-shadow:0 8px 26px rgba(0,0,0,.35);transition:transform .15s}
   .lp-call:hover{transform:translateY(-2px)}
   .lp-text{background:transparent;color:#fff;font-weight:600;font-size:1.12rem;padding:18px 30px;border-radius:14px;text-decoration:none;
     border:2px solid rgba(255,255,255,.8);display:inline-flex;align-items:center;gap:10px}
   .lp-text:hover{background:rgba(255,255,255,.12)}
-  .lp-trust{margin-top:26px;font-size:.95rem;color:#f6dfe2;display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
+  .lp-trust{margin-top:26px;font-size:.95rem;color:#dfe9f5;display:flex;gap:10px 22px;justify-content:center;flex-wrap:wrap}
   .lp-trust span::before{content:"✓ ";color:var(--lp-accent);font-weight:700}
 
   .lp-steps{background:var(--lp-cream)}
@@ -60,7 +52,7 @@
   .lp-card{position:relative;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:block;text-decoration:none}
   .lp-card img{width:100%;height:250px;object-fit:cover}
   .lp-card span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;color:#fff;font-weight:600;
-    background:linear-gradient(transparent,rgba(20,10,12,.85))}
+    background:linear-gradient(transparent,rgba(7,20,36,.85))}
 
   .lp-reviews{background:var(--lp-pine)}
   .lp-reviews h2{color:#fff;margin-bottom:30px}
@@ -68,16 +60,16 @@
   .lp-form{background:var(--lp-cream)}
   .lp-form h2{margin-bottom:8px}
   .lp-form .sub-center{text-align:center;color:#33455e}
-  .lp-form .btn{background:var(--lp-deep);box-shadow:0 4px 16px rgba(122,18,32,.35)}
+  .lp-form .btn{background:var(--lp-deep);box-shadow:0 4px 16px rgba(11,43,76,.35)}
   .lp-form .btn:hover{background:var(--lp-deeper)}
 
-  .lp-foot{background:var(--lp-deeper);color:#f3dfe1;text-align:center;padding:30px 24px 110px;font-size:.93rem}
+  .lp-foot{background:var(--lp-deeper);color:#dfe9f5;text-align:center;padding:30px 24px 110px;font-size:.93rem}
   .lp-foot a{color:#fff}
 
   .lp-bar{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-    background:rgba(40,6,12,.96);box-shadow:0 -6px 20px rgba(0,0,0,.3)}
+    background:rgba(7,20,36,.96);box-shadow:0 -6px 20px rgba(0,0,0,.3)}
   .lp-bar a{flex:1;text-align:center;font-weight:700;text-decoration:none;padding:14px 10px;border-radius:12px;font-size:1.05rem}
-  .lp-bar .c{background:var(--lp-accent);color:#3a0a12}
+  .lp-bar .c{background:var(--lp-accent);color:#0b2b4c}
   .lp-bar .t{background:#fff;color:var(--lp-deep)}
   @media(min-width:900px){.lp-bar{left:auto;right:22px;bottom:22px;width:360px;border-radius:16px;padding:10px}.lp-foot{padding-bottom:40px}}
   @media(prefers-reduced-motion:reduce){.lp-call{transition:none}}
@@ -140,12 +132,12 @@
   </nav>
 </header>
 
-<div class="lp-lights" aria-hidden="true"></div>
+<div class="lp-gold" aria-hidden="true"></div>
 
 <section class="lp-hero">
-  <div class="lp-eyebrow">January start dates are open</div>
+  <div class="lp-eyebrow">New Year, New Yard &middot; 2027</div>
   <h1>A yard worth <em>coming home to.</em></h1>
-  <p class="lead">Artificial turf, concrete patios, pavers and retaining walls, built by Jose and his crew. Call or text now and get your free estimate before the new year.</p>
+  <p class="lead">Artificial turf, concrete patios, pavers and retaining walls, built by Jose and his crew. January start dates are open. Call or text now for your free estimate.</p>
   <div class="lp-cta">
     <a class="lp-call" href="tel:+19168494844">📞 Call (916) 849-4844</a>
     <a class="lp-text" href="sms:+19168494844?&body=Hi%2C%20I%27d%20like%20a%20free%20estimate%20for%20my%20yard.">💬 Text us a photo</a>
